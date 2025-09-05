@@ -1,0 +1,3 @@
+set tabsize 4
+set magic
+set titlecolor bold,white,#81f

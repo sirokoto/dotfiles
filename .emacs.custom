@@ -1,0 +1,25 @@
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(custom-enabled-themes '(gruber-darker))
+ '(custom-safe-themes
+   '("3793b8a8e626a24a8e6aaba21a055473990bd7f2fb69c23e75bb07014d1007c8"
+	 "01a9797244146bbae39b18ef37e6f2ca5bebded90d9fe3a2f342a9e863aaa4fd"
+	 default))
+ '(display-line-numbers-type 'visual)
+ '(global-display-line-numbers-mode t)
+ '(inhibit-startup-screen t)
+ '(package-selected-packages
+   '(catppuccin-theme cmake-mode company company-c-headers company-glsl
+					  gruber-darker-theme ido-completing-read+
+					  lsp-mode lsp-python-ms lsp-treemacs lsp-ui
+					  move-text smex treesit-auto))
+ '(tab-width 4))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )

@@ -1,0 +1,117 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/home/sirokoto/.config/" . "kitty/")
+ ("/home/sirokoto/dev/c/" . "png_parse/")
+ ("/home/sirokoto/vm/" . "win10/")
+ ("/home/sirokoto/dev/python/" . "game/")
+ ("/home/sirokoto/dev/" . "c/")
+ ("/home/sirokoto/" . "dev/")
+ ("/home/sirokoto/dev/cpp/1/src/" . "shaders/")
+ ("/home/sirokoto/dev/cpp/1/" . "src/")
+ ("/home/sirokoto/dev/cpp/" . "1/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/home/sirokoto/dev/c/png_parse/"
+ "/home/sirokoto/dev/c/sdl/"
+ "/home/sirokoto/dev/c/1/"
+ "/home/sirokoto/"
+ "/home/sirokoto/.config/kitty/"
+ "/home/sirokoto/dev/c/prank/"
+ "/home/sirokoto/dev/cpp/2/"
+ "/home/sirokoto/dev/cpp/"
+ "/home/sirokoto/dev/bash/convert/"
+ "/home/sirokoto/Downloads/webui/"
+ "/home/sirokoto/dev/python/Project/"
+ "/home/sirokoto/vm/win10/"
+ "/home/sirokoto/dev/c/student/"
+ "/home/sirokoto/dev/python/game/"
+ "/home/sirokoto/dev/cpp/1/"
+ "/home/sirokoto/dev/cpp/1/src/"
+ "/home/sirokoto/dev/python/undertale/"
+ "/home/sirokoto/dev/cpp/1/src/shaders/"
+ "/home/sirokoto/dev/sites/html_charger/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ "main.c"
+ "Makefile"
+ ".emacs"
+ "kitty.conf"
+ "main.cpp"
+ "test.sh"
+ "convert.sh"
+ "play_file.h"
+ "run.sh"
+ "env.sh"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/home/sirokoto/" (26809 51921 152491 815000) ".config/" "Рабочий стол/" ".emacs" ".icons/" "go/" ".emacs.custom" "../" ".python_history" ".pulse-cookie" ".zshrc" ".pyenv/" ".nanorc" ".var/" ".bashrc" ".emacs.d/" ".mozilla/" "Retrieval-based-Voice-Conversion-WebUI/" ".pki/" "Videos/" ".bash_profile" ".wget-hsts" ".android/" ".steampath" "Изображения/" "vm/" ".klei/" ".nv/" ".zcompdump-pc-5.9.zwc" ".gtkrc-2.0" ".cache/" ".steam/" ".bash_logout" "freetype2/" "dev/" "./" "Downloads/" ".local/" ".emacs.local/" ".zcompdump-pc-5.9" ".histfile" ".emacs.custom~" ".ssh/" ".oh-my-zsh/" "Desktop/" ".zsh_history" "Pictures/" ".steampid" ".emacs~" ".p10k.zsh" "opt/")
+
+ ("/home/sirokoto/dev/c/png_parse/" (26809 49000 926602 375000) "main" "../" "image.png" "Makefile" "./" "main.c")
+
+ ("/home/sirokoto/dev/c/" (26808 3538 20664 40000) "prank/" "../" "panim/" "student/" "sdl/" "png_parse/" "./" "1/")
+
+ ("/home/sirokoto/dev/c/sdl/" (26805 57803 978737 275000) "../" "./" "main.c" ".#main.c")
+
+ ("/home/sirokoto/dev/c/1/" (26792 40650 297771 142000) "main" "../" "main.c~" "main.exe" "./" "main.c")
+
+ ("/home/sirokoto/.config/kitty/" (26805 46650 886976 278000) "../" "kitty.conf~" "./" "kitty.conf")
+
+ ("/home/sirokoto/.config/" (26805 46401 69326 581000) "glib-2.0/" "kactivitymanagerdrc" "yay/" "trashrc" "dolphinrc" "krdpserverrc" "haruna/" "QtProject.conf" "kded5rc" "vmpk.sourceforge.net/" "anicli-ru/" "katevirc" "drkonqirc" "cachyos/" "REAPER/" "kconf_updaterc" "go/" "spectaclerc" "libinput-gestures.conf" "assets/" "xdg-desktop-portal-kderc" "world-host-mod/" "kglobalshortcutsrc" "plasmanotifyrc" "kplymouththemeinstallerrc" "../" "balenaEtcher/" "NuGet/" "kitty/" "matplotlib/" "Google/" "kfontinstuirc" "libaccounts-glib/" "autostart/" "kwalletrc" "plasma-workspace/" "Vampire_Survivors_Data/" "baloofileinformationrc" "yandex-browser/" "kwinoutputconfig.json" "user-dirs.dirs" "xsettingsd/" "knfsshare" "Kitware/" "nvim/" "yandex-music/" "bluedevilglobalrc" "gtk-4.0/" "systemd/" "v2raya/" "qBittorrent/" "pulse/" "systemmonitorrc" "Electron/" "yandex-music.conf" "sayonara/" "unity3d/" "arkrc" "kxkbrc" "htop/" "pavucontrol.ini" "filetypesrc" "ngrok/" "Vampire_Survivors/" "cachyos-hello.json" "paradox-launcher-v2/" "PlasmaDiscoverUpdates" "dconf/" "plasma-welcomerc" "ksmserverrc" "plasmaparc" "kcminputrc" "kscreenlockerrc" "kdedefaults/" "plasma-org.kde.plasma.desktop-appletsrc" "Gaijin/" "Code - OSS/" "session/" "plasmarc" "krunnerrc" "konsolesshconfig" "deepin/" "tiled/" "nwg-look/" "user-dirs.locale" "alacritty/" "ktimezonedrc" "heroic/" "OpenRGB/" "jadx/" "gtkrc" "micro/" "nekoray/" "mpv/" "mimeapps.list" "menus/" "kiorc" "steamtinkerlaunch/" "gtkrc-2.0" "Trolltech.conf" "aseprite/" "./" "baloofilerc" "plasmashellrc" "kactivitymanagerd-statsrc" "powermanagementprofilesrc" "mapeditor.org/" "nvtop/" "kcmfonts" "kwinrc" "konsolerc" "OFME-Linux/" "audacity/" "gtk-3.0/" "ksplashrc" "klaunchrc" "simple-update-notifier/" "kde.org/" "powershell/" "kdeconnect/" "kded6rc" "discord/" "fontconfig/" "Android Open Source Project/" "kdeglobals" "KDE/" "WarThunder/" "sddmthemeinstallerrc" "powerdevilrc" "harunarc" "vesktop/" "btop/" "rncbc.org/" "Vampire_Survivors_1080480278/" "plasma-localerc" "kioslaverc" "discoverrc")
+
+ ("/home/sirokoto/dev/c/prank/" (26805 44572 972539 538000) "main" "../" "play_file.h" "main.c~" "play_file.h~" "mas.c~" "#temp#" "Makefile~" "rat-dance-music.mp3" "Makefile" "m.wav" "./" "main.c" "mas" ".#main.c" "mas.c")
+
+ ("/home/sirokoto/dev/cpp/2/" (26805 41210 465882 311000) "main" "../" "main.cpp" "Makefile~" "Makefile" "./" "main.cpp~")
+
+ ("/home/sirokoto/dev/cpp/" (26805 40593 620310 47000) "../" "2/" "./" "1/")
+
+ ("/home/sirokoto/dev/cpp/1/" (26805 36907 364679 960000) "../" "main.cpp" "CMakeLists.txt~" "src/" "Makefile~" "Makefile" "./" "main.cpp~" "CMakeLists.txt" "build/")
+
+ ("/home/" (26803 54489 434093 707000) "../" "sirokoto/" "./")
+
+ ("/home/sirokoto/dev/" (26805 27823 610221 825000) "python/" "sites/" "../" "c/" "bash/" "cpp/" "rust/" "./")
+
+ ("/home/sirokoto/dev/bash/" (26805 27823 620221 742000) "../" "convert/" "./")
+
+ ("/home/sirokoto/dev/bash/convert/" (26805 37458 550610 442000) "../" "brbr.mp4" "convert.sh" "./" "check.mp4" "Rose_&_Bruno_Mars_-_APT.webm")
+
+ ("/home/sirokoto/dev/c/student/" (26785 33564 470255 461000) "main" "../" "main.c~" "./" "main.c")
+
+ ("/home/sirokoto/dev/python/Project/" (26791 5331 934612 867000) "game_over_screen_render.py" "README.md" "main.py" "assets/" "../" "#tilemap.py#" "button.py" "PlayerPrefs.py" "event.py" ".idea/" "webui_forge_cu121_torch231.7z" "tilemap.py" "tileset.py" ".git/" "player.py" "#game_over_screen_render.py#" "favicon.ico" "./" "spike.py" "configs.py" "download_favicon.ico" "SetupNinjaFlipInstaller.iss" "License.txt" "__pycache__/")
+
+ ("/home/sirokoto/dev/python/none_func/" (26798 59482 685052 709000) "main.py~" "../" "./" ".#main.py" "#main.py#" "main.py")
+
+ ("/home/sirokoto/dev/python/" (26798 58252 261015 159000) "game/" "pyinstxtractor/" "../" "undertale/" "./" "Project/" "none_func/")
+
+ ("/home/sirokoto/Downloads/webui/" (26792 38998 566217 74000) "run.sh" "env.sh" "environment.bat" "webui/" "update.bat" "run.sh~" "env.sh~" "system/" "run.bat" "../" "./")
+
+ ("/home/sirokoto/vm/win10/" (26785 52774 94017 748000) "run.sh" "F.qcow2" "win10.iso" "../" "./" "run.sh~")
+
+ ("/home/sirokoto/vm/" (26787 10026 267202 538000) "void/" "../" "./" "win10/")
+
+ ("/home/sirokoto/vm/void/" (26787 10026 267202 538000) "../" "./")
+
+ ("/home/sirokoto/dev/python/undertale/" (26774 64113 408659 439000) "NEW_rpg.py" "__pycache__/" "NEW_base.py" "../" "NEW_level.py" "./" "NEW_menu.py" "game.py~" "game.py" "NEW_index.py")
+
+ ("/home/sirokoto/dev/python/game/" (26779 27013 561847 47000) ".venv/" "../" "./" "game.py~" "game.py")
+
+ ("/home/sirokoto/vm/voidlinux/" (26784 48803 894277 386000) "run.sh" "voidlinux_musl.iso" "vld.qcow2" ".#run.sh" "../" "./")
+
+ ("/home/sirokoto/dev/cpp/1/src/" (26775 467 283113 721000) "main.cpp" "main.cpp~" "../" "./" "shaders/")
+
+ ("/home/sirokoto/dev/cpp/1/src/shaders/" (26773 7002 992736 282000) "../" "./" "fragment.glsl" "vertex.glsl")
+
+ ("/home/sirokoto/dev/sites/html_charger/" (26767 6892 528785 614000) "index.css" "index.html" "index.js~" "index.css~" "../" "./" "index.js" "index.html~")
+
+ ("/home/sirokoto/dev/cpp/1/build/" (26773 5956 615704 349000) "Makefile" "CMakeCache.txt" "../" "./" "CMakeFiles/" "main" "cmake_install.cmake")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t

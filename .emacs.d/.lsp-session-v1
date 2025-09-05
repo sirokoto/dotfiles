@@ -1,0 +1,1 @@
+#s(lsp-session ("/home/sirokoto/dev/cpp" "/home/sirokoto/dev/cpp/1" "/home/sirokoto/dev/c" "/home/sirokoto/dev/python" "/home/sirokoto/dev/python/Project" "/home/sirokoto/dev/python/game") ("/home/sirokoto/dev/python/undertale/") #s(hash-table test equal) #s(hash-table test equal) #s(hash-table test equal))

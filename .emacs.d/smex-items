@@ -1,0 +1,45 @@
+
+;; ----- smex-history -----
+(
+ compile
+ recompile
+ query-replace
+ replace-regexp
+ duplicate-line
+ dired
+ comment-region
+)
+
+;; ----- smex-data -----
+(
+ (buffer-menu . 1)
+ (customize-themes . 2)
+ (switch-to-prev-buffer . 2)
+ (eval-buffer . 33)
+ (customize-variable . 5)
+ (package-list-packages . 6)
+ (cmake-mode . 1)
+ (mkdir . 7)
+ (company-glsl . 1)
+ (glsl-mode . 1)
+ (anaconda-mode . 1)
+ (package-install . 7)
+ (company-anaconda . 1)
+ (package-delete . 2)
+ (duplicate-line . 7)
+ (cursor-sensor-mode . 1)
+ (upcase-word . 3)
+ (replace-regexp . 10)
+ (theme-choose-variant . 2)
+ (indent-bars-mode . 1)
+ (compile . 14)
+ (recompile . 184)
+ (man . 1)
+ (finder-commentary . 1)
+ (uncomment-region . 1)
+ (make-face . 1)
+ (comment-region . 2)
+ (move-to-column . 1)
+ (dired . 1)
+ (query-replace . 3)
+)
